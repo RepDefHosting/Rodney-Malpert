@@ -1,0 +1,283 @@
+Who Wrote Shakespeare? A Bayesian Reassessment
+Overview. This analysis grew out of an extended discussion between Rodney Malpert and 
+ChatGPT concerning the Shakespeare authorship question. The starting concern was 
+methodological and sociological. Malpert argued that the overwhelming Stratfordian consensus 
+within English departments should not itself be given heavy evidentiary weight, especially 
+because the issue is often treated as professionally disreputable rather than as an open historical 
+attribution problem. ChatGPT agreed that consensus should not simply be converted into a 
+Bayesian prior, but initially expected the actual documentary evidence for William Shakespeare 
+of Stratford to dominate. The analysis then proceeded in stages, with several of Malpert’s 
+interventions materially changing the result.
+Current provisional working estimate: approximately 30% Stratford / 70% substantial 
+alternative authorship
+1. Define the hypotheses correctly
+The first decision was not to begin with Shakespeare versus Oxford. Instead:
+H_S = Shakespeare of Stratford was substantially the principal author
+H_A = the conventional attribution is substantially wrong
+The alternative initially included Edward de Vere, Henry Neville, another concealed principal 
+author, a substantially different collaborative arrangement, or another unidentified alternative. 
+This avoids the invalid inference that if one alternative candidate fails, Stratford is therefore 
+established.
+2. Initial prior: 80% Stratford
+ChatGPT began deliberately favorable to Stratford. A named theatrical professional whose name 
+appears on published works and who was connected with the company performing them 
+deserves a substantial prior. But anonymous publication, pseudonyms, collaboration, patronage, 
+and concealment were real features of the early modern literary world, so a 99% prior seemed 
+unjustified.
+P(S)=80%, P(A)=20%; prior odds S:A = 4:1
+Rodney Malpert, J.D., M.A. (Cornell University)
+AI collaboration: ChatGPT (OpenAI, GPT-5.6 Sol) - Bayesian analysis, research synthesis, and sensitivity testing.
+
+3. Contemporary attribution initially pushes Stratford to about 94%
+The strongest conventional evidence is contemporary attribution: Shakespeare’s company 
+connections, his will’s references to Burbage, Heminges, and Condell, the First Folio, and Ben 
+Jonson. ChatGPT initially assigned LR_S=4, producing odds of 16:1 and roughly 94% Stratford.
+Malpert then made an important qualification: under a front-man/intermediary hypothesis, 
+Shakespeare’s presence in the theater world is expected under both hypotheses. The real 
+evidentiary problem for the alternative is not theatrical involvement itself, but specific testimony 
+presenting Shakespeare as the author.
+4. Personal-documentary asymmetry
+Malpert emphasized what became one of the strongest anti-Stratfordian factors. The problem is 
+not simply that little survives concerning Shakespeare. Quite a bit survives concerning the 
+Stratford man—property, litigation, business, taxes, family matters, a deposition, his will, 
+theatrical associates, and finances. The asymmetry is that the businessman survives much better 
+than the literary man.
+ No uncontested literary manuscript or play draft.
+ No private literary correspondence.
+ No personal notebook or commonplace book.
+ No known library catalogue or annotated classical books.
+ No literary bequest proportionate to the corpus.
+ChatGPT provisionally treated this pattern as about four times more expected under some form 
+of alternative authorship than under conventional authorship.
+LR_S = 0.25; 94%  approximately 80% Stratford→
+5. Malpert’s “platform” argument about genius
+ChatGPT initially noted that whoever wrote Shakespeare had to be an extraordinary genius, so 
+the rarity of genius itself cannot be used against Stratford. Malpert objected that this was 
+incomplete. The correct comparison conditions on extreme genius and asks whether the observed 
+corpus is more probable given an elite educational/courtly platform or the documented Stratford 
+platform.
+P(corpus | extreme genius + Stratford platform) vs. P(corpus | extreme genius + 
+elite/courtly platform)
+At the far tail of achievement, supporting variables—education, languages, travel, access, 
+aristocratic experience, court exposure, libraries, diplomacy—can matter more, not less. ChatGPT 
+agreed that this was a genuine Bayesian correction.
+
+6. Systematic audit of authorial knowledge and social profile
+The audit considered Latin, Greek/classics, rhetoric, Italian and French sources, law, politics, 
+court culture, diplomacy, aristocratic recreation, falconry, tennis, military knowledge, honor 
+culture, elite manners, geography, foreign settings, and the extraordinary breadth of intellectual 
+reference throughout the corpus.
+The strongest Stratfordian counterargument is that a Stratford grammar-school education, if 
+attended, could have been rigorous in Latin rhetoric and imitation, and London itself offered 
+booksellers, playwrights, lawyers, patrons, travelers, diplomats, actors, court performances, and 
+collaborators. Nevertheless, the cumulative authorial profile remained substantially easier to 
+explain under an elite/courtly-author scenario, especially regarding tacit social knowledge rather 
+than merely factual knowledge.
+Authorial-profile LR_S revised from 0.30  0.15  central estimate 0.10→ →
+Thus the working model treated the observed authorial profile as roughly 10:1 more expected 
+under an elite/alternative-author scenario than under straightforward Stratfordian authorship, 
+with a broad uncertainty range.
+7. Revisiting Ben Jonson
+Malpert recalled that anti-Stratfordians read several Jonsonian passages as potentially ironic or 
+double-edged: the Droeshout engraving poem, “small Latin and less Greek,” “Sweet Swan of 
+Avon,” “a monument without a tomb,” and alleged satirical figures such as Sogliardo or “Poet-
+Ape.” The strongest cryptographic readings were not accepted as established. Jonson remains real 
+evidence for Stratford, but the testimony appeared less transparently documentary than first 
+assumed.
+Contemporary-attribution LR_S reduced from 4.0 to approximately 3.0
+8. First major recalculation
+The provisional model then used: contemporary attribution 3.0; personal documentary gap 0.25; 
+authorial profile 0.10; generic biographical mismatch 0.70; chronology/stylometry 2.0.
+4 × 3 × 0.25 × 0.10 × 0.70 × 2 = 0.42
+Posterior odds S:A = 0.42:1  P(S)  29.6%, P(A)  70.4%→ ≈ ≈
+This was a striking reversal from the initial 80% Stratford prior.
+9. Caution about convergence near 60–70%
+ChatGPT noted that this controversial minority hypothesis was also landing near the range 
+reached in the Jesus-historicity discussion, and suggested treating that coincidence as a reason for 
+
+caution rather than reassurance. Malpert responded that even if later work moved Stratford back 
+to 60–70%, a 30–40% alternative probability would still be radically different from treating the 
+issue as intellectually closed or disreputable.
+10. Edward de Vere (Oxford) as the leading traditional alternative
+Oxford has a striking profile: aristocratic upbringing, elite education, known poetry, 
+contemporary literary reputation, court experience, patronage, theatrical connections, Italian 
+travel, political and personal drama, and access to the social world repeatedly depicted in 
+Shakespeare. This materially improves the fit of the independently inferred authorial profile.
+J. Thomas Looney’s attempt to infer characteristics of the author before identifying Oxford was 
+methodologically interesting because ex-ante profile matching is less vulnerable to pure post-hoc 
+cherry-picking. But the method lacks a proper denominator: how many other Elizabethans would 
+also satisfy many of the traits?
+Oxford’s biography was provisionally regarded as perhaps about 3:1 more expected under 
+Oxford than Stratford, while keeping a substantial discount for post-hoc matching.
+11. Oxford’s known poetry and stylometry
+Oxford was unquestionably a poet, a major advantage over candidates whose literary capacity 
+must be inferred from nothing. Oxfordians identify thematic and verbal parallels between his 
+surviving poems and Shakespeare. But stylometric studies have not established Oxford as 
+Shakespeare and sometimes point against him. Because Oxford’s securely known literary corpus 
+is small, early, and generically different from mature Shakespeare, the negative stylometric 
+evidence was treated as only mild rather than decisive.
+12. Oxford’s major weakness: death in 1604
+Oxford died in 1604, while conventional chronology places several plays later, including King 
+Lear, Macbeth, Antony and Cleopatra, Coriolanus, The Winter’s Tale, The Tempest, Henry VIII, 
+and The Two Noble Kinsmen. Oxfordians respond that some plays were written earlier than 
+conventional dating suggests, that Oxford may have left earlier versions revised later, or that 
+manuscripts were staged/released posthumously. The 2011 film Anonymous adopts a 
+stockpile/posthumous-release version of this solution.
+Because composition dates are usually inferred rather than supplied by dated authorial 
+manuscripts, Oxford’s death is not a binary disqualification. But post-1604 source dependencies 
+and Jacobean features remain a serious penalty.
+Working chronology penalty against Oxford: roughly 3.3:1
+
+13. Henry Neville emerges as a serious second alternative
+Neville proved more interesting than expected. Born around 1563–64 and alive until 1615, he fits 
+the conventional chronology. He was highly educated, a parliamentarian and diplomat, 
+ambassador to France, widely traveled, familiar with Italy, and immersed in elite court and 
+political life. This solves Oxford’s biggest chronological problem.
+Neville’s weakness is the opposite of Oxford’s: he lacks a strong independent literary identity. 
+There is no securely attributed body of poetry or drama demonstrating anything like 
+Shakespearean creative ability.
+14. Hand D in Sir Thomas More
+Many mainstream attribution scholars regard the Hand D addition to Sir Thomas More as 
+Shakespearean on stylistic, linguistic, orthographic, and paleographic grounds. Neville 
+proponents argue that Hand D resembles authenticated Henry Neville handwriting. If both 
+propositions were securely established—Hand D is Shakespearean, and Hand D is Neville’s 
+handwriting—the consequences would be enormous.
+The discussion found that the Neville-handwriting claim has not yet been established by a 
+rigorous blind forensic comparison. Problems include small sample sizes, uncertainty about some 
+comparison specimens, common Elizabethan secretary-hand conventions, and lack of a large 
+control set. An Oxfordian critic has also argued that several characteristic Hand D features are 
+absent from Neville’s known hand.
+Current provisional Hand D evidence: modestly favorable to Neville, roughly LR  2, not a≈  
+smoking gun
+15. Neville-related physical documentary claims
+A major clarification was that “authentication” involves several distinct questions:
+1. Is the physical object genuine?
+2. Did it belong to Henry Neville?
+3. Did Neville personally write the annotations?
+4. Do the annotations predate and causally relate to Shakespeare?
+Tower Notebook
+The notebook itself is genuine, but its direct attribution to Neville is not secure. Its claimed 
+relationship to Henry VIII is also weakened by the possibility that relevant coronation material 
+belongs to Fletcher’s portion of the collaborative play. Current independent evidentiary value is 
+low.
+
+Annotated Hall’s Chronicle
+Hall is unquestionably an important source for Shakespeare’s histories. If the annotations could 
+be shown to be Neville’s and to cluster specifically around passages transformed into 
+Shakespeare, the evidence could become powerful. At present Neville’s authorship of the 
+annotations is not established.
+Annotated Belleforest and Hamlet
+Belleforest belongs to the Hamlet source tradition. The annotations are intriguing, but 
+“interesting annotations” do not establish “Neville wrote them” or “Shakespeare used this exact 
+copy.” This remains high-upside but unproven evidence.
+Neville-family manuscripts
+Some authenticated Neville handwriting survives, which is important because it supplies a real 
+comparison corpus for Hand D and disputed marginalia. The problem arises when anonymous 
+hands or books descending through the family are automatically attributed to Henry Neville.
+Northumberland Manuscript
+This manuscript is unquestionably genuine and contains Shakespeare’s name, references to 
+Shakespearean works, Baconian material, and contemporary pen trials. Neville-related names or 
+motto material also appear, but Henry Neville’s personal hand or ownership has not been 
+securely demonstrated. If such a connection were established, the evidentiary importance would 
+rise sharply.
+Worsley/Neville library marginalia
+Family provenance does not automatically show that Henry Neville personally owned or 
+annotated a specific volume. The proper evidentiary sequence is provenance  hand attribution →
+ dating  specific Shakespeare source relationship.→ →
+16. Revised candidate distribution
+After deeper consideration of Oxford and Neville, the full alternative probability was not 
+assigned to one candidate. A representative working distribution became:
+Candidate / hypothesis Approximate probability
+William Shakespeare of Stratford 30%
+Edward de Vere, Earl of Oxford 30%
+Henry Neville 23%
+Other alternatives 17%
+The numbers are provisional and are not intended as precise statistical estimates. The key point 
+is that no candidate presently dominates.
+
+17. Female-authorship candidates
+The discussion briefly considered Emilia Bassano Lanier and Mary Sidney. Malpert initially 
+suspected that some female-authorship proposals might reflect contemporary ideological fashion. 
+ChatGPT argued that candidates should be assessed on evidence rather than presumed motives. 
+Both women had real literary or courtly credentials, but as sole authors of the entire canon they 
+presently appear much weaker than Oxford or Neville because of weaker connections to the 
+theatrical/public Shakespeare identity, less persuasive canon-wide fit, lack of strong stylistic 
+attribution, and lack of a clear full-corpus concealment mechanism. They were therefore assigned 
+only a low single-digit share of the alternative space.
+18. The film Anonymous
+The 2011 Roland Emmerich film Anonymous popularized real issues—the documentary gap, 
+Oxford’s elite profile, concealment, and biographical mismatch—but also incorporated highly 
+speculative Prince Tudor material and dramatic inventions. The film itself therefore has no 
+Bayesian evidentiary value. Its solution to Oxford’s 1604 death is that Oxford had already written 
+the later plays, which were staged or released after his death.
+19. Current first-pass calculation
+Component LR for Stratford
+Contemporary attribution / Jonson 3.0
+Personal documentary asymmetry 0.25
+Authorial knowledge/social platform 0.10
+Generic biographical/profile mismatch 0.70
+Chronology/stylometry 2.0
+Starting odds 4:1; 4 × 3 × 0.25 × 0.10 × 0.70 × 2 = 0.42
+Posterior: approximately 29.6% Stratford / 70.4% substantial alternative
+20. Sensitivity analysis
+The least secure and most influential factor is the authorial-profile likelihood ratio. Holding other 
+inputs fixed:
+Authorial-profile LR_S Approx. Stratford posterior
+0.05 17%≈
+0.10 30%≈
+0.15 39%≈
+0.20 46%≈
+0.25 51%≈
+Thus the strongest unresolved general question is how improbable the observed corpus is given 
+extreme literary genius combined with the documented education, experience, social position, 
+travel, and intellectual environment of William Shakespeare of Stratford.
+
+21. Division of contributions
+ChatGPT’s principal contributions included defining the Bayesian hypothesis structure; supplying 
+the initial 80% Stratford prior; reconstructing the strongest documentary Stratfordian case; 
+assigning and recalculating provisional likelihood ratios; researching mainstream and alternative 
+scholarship; separating theatrical association from authorship testimony; auditing the authorial 
+knowledge profile; investigating Jonson, stylometry, chronology, Oxford, Neville, Hand D, and 
+disputed manuscripts; and repeatedly performing sensitivity calculations.
+Malpert’s principal contributions that materially changed the model included challenging the 
+epistemic weight of academic consensus; emphasizing that theatrical attribution evidence is less 
+diagnostic under a front-man hypothesis; insisting that the personal documentary gap deserves 
+major weight; introducing the “platform” argument about genius, education, travel, aristocratic 
+experience, and cultural capital; emphasizing tacit aristocratic sensibility; questioning the clarity 
+of Ben Jonson’s testimony; urging deeper consideration of Oxford’s biography; raising Henry 
+Neville; pressing specifically on Hand D; and demanding manuscript-by-manuscript analysis 
+rather than generic claims of “authentication.”
+22. Highest-value next tests
+ Compare Shakespeare’s surviving personal literary footprint systematically with Jonson, 
+Marlowe, Fletcher, Middleton, Chapman, Webster, Dekker, and other contemporaries.
+ Construct a candidate-neutral authorial profile and blind-score Stratford, Oxford, Neville, 
+Bacon, Marlowe, Derby, Sidney, Lanier, and others.
+ Audit each allegedly post-1604 play individually to determine how secure its composition date 
+really is.
+ Perform blinded paleographic and computer-vision comparison of Hand D using 
+authenticated Neville, Oxford, Stratford-signature, and control samples.
+ Establish provenance, handwriting, dating, and specific source relationships for Hall, 
+Belleforest, Northumberland, and Neville/Worsley marginalia.
+Conclusion
+The first-pass Bayesian audit began with an 80% Stratford prior and initially rose to roughly 94% 
+after contemporary attribution evidence. But the personal literary-document gap, the mismatch 
+between the known Stratford biography and the inferred authorial platform, the importance of 
+elite and aristocratic tacit knowledge, a less-than-perfectly transparent Jonsonian record, and the 
+existence of plausible alternative candidates materially reversed the result. The current working 
+estimate is about 30% Stratford versus 70% some substantial alternative authorship hypothesis. 
+The analysis does not prove Oxford, Neville, or any other candidate. Its central conclusion is 
+narrower but important: a fresh Bayesian analysis does not presently justify treating the 
+Shakespeare authorship question as remotely closed.
+
+Who Wrote Shakespeare? A Bayesian Reassessment
+About the Human Author
+Rodney Malpert holds a Juris Doctor (J.D.) and Master of Arts (M.A.) from Cornell University and
+completed all requirements for the Ph.D. in Government except the dissertation. His Cornell graduate
+work also included substantial coursework in analytic philosophy. He practiced law for many years in
+Silicon Valley and has taught law as an adjunct professor at Southern Methodist University and Arizona
+State University. He achieved the rank of Senior Master with the United States Chess Federation. Beyond
+his formal academic and professional training, he has pursued extensive independent study across
+philosophy, science, history, and related fields, including hundreds of courses in The Great Courses series
+and sustained book and journal study. His current research uses human-AI collaboration to examine
+questions at the intersection of history, literature, authorship, probability, and contested evidence.
+Rodney Malpert | September 2026 Page 9
